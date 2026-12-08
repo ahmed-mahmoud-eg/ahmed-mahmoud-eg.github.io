@@ -118,8 +118,6 @@ a.half{touch-action:manipulation;flex:1;display:flex;align-items:center;justify-
 
 .hijri{font-size:20px;font-weight:800;color:#fff;margin-top:10px}
 .hijri-sub{font-size:12.5px;font-weight:600;color:#aab5cc;margin-top:4px}
-.pclock{margin-top:10px;font-size:34px;font-weight:900;font-variant-numeric:tabular-nums;direction:ltr;transition:color .6s,text-shadow .6s}
-.pclock-per{margin-top:3px;font-size:12px;font-weight:700;color:#cdd6e8}
 .moon-wrap{margin-top:13px;display:flex;align-items:center;justify-content:center;gap:14px}
 .moon-info{text-align:right}
 .moon-name{font-size:16px;font-weight:800;color:#fff}
@@ -127,7 +125,8 @@ a.half{touch-action:manipulation;flex:1;display:flex;align-items:center;justify-
 .moon-base{fill:#141a2c;stroke:rgba(120,150,255,.3);stroke-width:1}
 .moon-lit{fill:#e9edfb}
 .hero{width:100%;display:flex;flex-direction:column;align-items:center}
-.grid,.side{width:100%}
+.grid,.col{width:100%}
+.col{display:contents}
 .h-contact{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}
 a.wa-sm{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 26px;border-radius:999px;background:linear-gradient(90deg,#3f6dff,#8a5cf0);color:#fff;text-decoration:none;font-size:14.5px;font-weight:700;box-shadow:0 6px 22px rgba(80,110,255,.35);touch-action:manipulation}
 a.wa-sm .ic{width:22px;height:22px}
@@ -146,7 +145,8 @@ a.mini:active{background:rgba(90,120,255,.2)}
   .wrap{width:min(980px,100%);min-height:100vh;padding:44px 32px 40px}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-top:20px}
   .grid > *{margin-top:0}
-  .side{display:flex;flex-direction:column;gap:16px}
+  .col{display:flex;flex-direction:column;gap:18px}
+  .col > *{margin-top:0}
   .bio{max-width:560px;font-size:15px}
   .links{max-width:520px}
 }
@@ -173,7 +173,20 @@ a.mini:active{background:rgba(90,120,255,.2)}
 <div class="h-contact rise" style="animation-delay:.6s"><a class="wa-sm" href="https://wa.me/201092272507" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.16-1.5A9.9 9.9 0 1 0 12.04 2Zm5.8 14.06c-.24.68-1.4 1.3-1.94 1.34-.52.05-1.01.24-3.4-.7-2.87-1.13-4.7-4.05-4.85-4.24-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09 1-2.38.26-.29.57-.36.76-.36h.55c.18 0 .42-.06.65.5.24.56.8 1.95.87 2.09.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.15-.29.31-.12.6.16.29.73 1.2 1.57 1.95 1.08.96 1.99 1.26 2.27 1.4.28.15.45.13.61-.07.17-.2.7-.82.88-1.1.19-.28.37-.23.62-.14.25.09 1.6.76 1.88.9.28.14.46.21.53.32.07.12.07.68-.17 1.36Z"/></svg></span>كلمني على واتساب</a><div class="h-row"><a class="mini" href="mailto:moa173372@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 5.5 8-5.5"/></svg></span>إيميل</a><a class="mini" href="https://github.com/ahmed-mahmoud-eg" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></span>جيت هاب</a></div></div>
 </div>
 <div class="grid">
-<div class="ramadan rise" style="animation-delay:.38s" id="ramadan">
+<div class="col col-a">
+<div class="card rise" style="animation-delay:.38s" id="dateCard">
+<div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>تاريخ اليوم</span></div>
+<div class="hijri" id="hijriDate"></div>
+<div class="hijri-sub" id="gregDate"></div>
+</div>
+<div class="card rise" style="animation-delay:.44s" id="moonCard">
+<div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 7 7 0 1 0 20 13.5z"/></svg><span>قمر الليلة</span></div>
+<div class="moon-wrap">
+<svg id="moonSvg" width="74" height="74" viewBox="0 0 74 74"><circle class="moon-base" cx="37" cy="37" r="30"/><path class="moon-lit" id="moonLit" d=""/></svg>
+<div class="moon-info"><div class="moon-name" id="moonName"></div><div class="moon-sub" id="moonSub"></div></div>
+</div>
+</div>
+<div class="ramadan rise" style="animation-delay:.5s" id="ramadan">
 <div class="rd-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2Z"/></svg><span id="rdTitle">العد التنازلي لرمضان</span></div>
 <div class="rd-boxes" id="rdBoxes">
 <div class="rd-box"><div class="rd-num" id="rdD">--</div><div class="rd-lbl">يوم</div></div>
@@ -183,37 +196,21 @@ a.mini:active{background:rgba(90,120,255,.2)}
 </div>
 <div class="rd-note" id="rdNote">الموعد المتوقع: ٨ فبراير ٢٠٢٧</div>
 </div>
-<div class="card rise" style="animation-delay:.42s" id="prayer">
+<div class="card rise" style="animation-delay:.56s" id="prayer">
 <div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>مواقيت الصلاة في الأقصر</span></div>
 <div class="c-sub" id="pDate"></div>
 <div class="next" id="pNext"></div>
 <div class="pt" id="pGrid"></div>
 </div>
-<div class="card rise" style="animation-delay:.46s" id="adhkar">
+</div>
+<div class="col col-b">
+<div class="card rise" style="animation-delay:.62s" id="adhkar">
 <div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 13.2A8.2 8.2 0 1 1 10.8 4 6.6 6.6 0 0 0 20 13.2Z"/></svg><span id="azTitle">أذكار</span></div>
 <div class="c-sub" id="azSub"></div>
 <div class="az-tabs"><button id="tabM" type="button">أذكار الصباح</button><button id="tabE" type="button">أذكار المساء</button></div>
 <div class="az-list" id="azList"></div>
 <button class="az-more" id="azMore" type="button">عرض المزيد</button>
 <button class="az-reset" id="azReset" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>إعادة تعيين العدّاد</button>
-</div>
-<div class="side">
-<div class="card rise" style="animation-delay:.5s" id="dateCard">
-<div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>تاريخ اليوم</span></div>
-<div class="hijri" id="hijriDate"></div>
-<div class="hijri-sub" id="gregDate"></div>
-</div>
-<div class="card rise" style="animation-delay:.55s" id="clockCard">
-<div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg><span>الساعة الآن</span></div>
-<div class="pclock" id="pClock">--:--:--</div>
-<div class="pclock-per" id="pClockPer"></div>
-</div>
-<div class="card rise" style="animation-delay:.6s" id="moonCard">
-<div class="c-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4 7 7 0 1 0 20 13.5z"/></svg><span>قمر الليلة</span></div>
-<div class="moon-wrap">
-<svg id="moonSvg" width="74" height="74" viewBox="0 0 74 74"><circle class="moon-base" cx="37" cy="37" r="30"/><path class="moon-lit" id="moonLit" d=""/></svg>
-<div class="moon-info"><div class="moon-name" id="moonName"></div><div class="moon-sub" id="moonSub"></div></div>
-</div>
 </div>
 </div>
 </div>
@@ -479,21 +476,6 @@ function renderDate(){
   try{hijriEl.textContent=new Intl.DateTimeFormat('ar-EG-u-ca-islamic-umalqura',{timeZone:TZN,weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d)}catch(e){hijriEl.textContent=''}
   gregEl.textContent=new Intl.DateTimeFormat('ar-EG',{timeZone:TZN,weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
 }
-// Clock tinted by the current prayer period
-var PCOL={fajr:'#8fb0ff',sunrise:'#ffd36e',dhuhr:'#6ea8ff',asr:'#ff9e64',maghrib:'#e5799b',isha:'#a06ee6'};
-var PORDER=['fajr','sunrise','dhuhr','asr','maghrib','isha'];
-var clockEl=document.getElementById('pClock'),clockPer=document.getElementById('pClockPer'),clockCard=document.getElementById('clockCard');
-function renderClock(){
-  var o=cairoParts(new Date()),nh=nowHours(o),t=times||prayerTimes(o.year,o.month,o.day);
-  clockEl.textContent=pad(o.hour)+':'+pad(o.minute)+':'+pad(o.second);
-  var cur='isha';
-  for(var i=0;i<PORDER.length;i++){if(nh>=t[PORDER[i]])cur=PORDER[i]}
-  var col=PCOL[cur],nm='';
-  clockEl.style.color=col;clockEl.style.textShadow='0 0 18px '+col+'66';
-  clockCard.style.borderColor=col+'80';clockCard.style.boxShadow='0 0 22px '+col+'26';
-  NAMES.forEach(function(n){if(n[0]===cur)nm=n[1]});
-  clockPer.innerHTML='الفترة الحالية: <b style="color:'+col+'">'+nm+'</b>';
-}
 // Moon phase for tonight, computed on the device (Meeus low-precision)
 var moonNameEl=document.getElementById('moonName'),moonSubEl=document.getElementById('moonSub'),moonLit=document.getElementById('moonLit'),moonLast='';
 var PHASES=['محاق','هلال أول','تربيع أول','أحدب متزايد','بدر','أحدب متناقص','تربيع أخير','هلال أخير'];
@@ -516,7 +498,7 @@ function renderMoon(){
   else d='M '+cx+' '+(cy-r)+' A '+r+' '+r+' 0 0 0 '+cx+' '+(cy+r)+' A '+rx+' '+r+' 0 0 '+(ph<.75?0:1)+' '+cx+' '+(cy-r);
   moonLit.setAttribute('d',d);
 }
-function loop(){renderPrayer();renderDate();renderClock();renderMoon();var a=autoPeriod();if(manual&&manual===a)manual=null;renderAz(false)}
+function loop(){renderPrayer();renderDate();renderMoon();var a=autoPeriod();if(manual&&manual===a)manual=null;renderAz(false)}
 loop();setInterval(loop,1000);
 })();
 </script>
