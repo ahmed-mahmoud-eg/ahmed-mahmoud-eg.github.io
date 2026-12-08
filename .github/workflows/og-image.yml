@@ -1287,7 +1287,6 @@ B64
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm .github/workflows/og-image.yml
           git add -A
           git commit -m "Add social preview image"
           git push
